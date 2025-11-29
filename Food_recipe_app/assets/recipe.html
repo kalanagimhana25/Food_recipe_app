@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Recipe</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+                integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+                crossorigin="anonymous">
+        <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+        <main>
+                <div class="container">
+                        <header class="d-flex justify-content-center py-3">
+                                <ul class="nav nav-pills">
+                                        <li class="nav-item"><a href="#" class="nav-link" aria-current="page"
+                                                        id="main_topic">Food
+                                                        Recipe</a></li>
+                                        <li class="nav-item"><a href="index.html" class="nav-link active"
+                                                        aria-current="page" id="home_button">Home</a></li>
+                                        <li class="nav-item"><a href="recipe.html" class="nav-link">Main Recipe</a></li>
+                                        <li class="nav-item"><a href="#random_food" class="nav-link">Random Recipe</a>
+                                        </li>
+                                        <li class="nav-item"><a href="ingredient_based_page.html"
+                                                        class="nav-link">Search Ingredient</a>
+                                        </li>
+                                        <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                                </ul>
+                        </header>
+                </div>
+                <div class="recipe_main_container">
+
+                        <div class="recipe_main_left">
+                                <div class="recipe_main_image"><img id="recipe_main_image" src="images/recipe_image.jpg"
+                                                alt="recipe">
+                                </div>
+                                <div id="main_recipe_ingredients">
+
+                                </div>
+                        </div>
+                        <div class="recipe_main_right">
+                                <div class="main_meal_name">
+                                        <h2 id="main_meal_name">main meal name</h2>
+                                </div>
+                                <p id="main_meal_recipe">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam
+                                        explicabo
+                                        accusamus incidunt
+                                        fugit
+                                        iusto ad laboriosam tenetur aut tempore delectus, dolorem pariatur ullam libero
+                                        veritatis labore
+                                        temporibus! Eveniet, maiores itaque.</p>
+                        </div>
+                </div>
+
+
+                <div class="category_topic">
+                        <h1 id="category_topic">Category Topic</h1>
+                </div>
+                <div class="category_main_container">
+                        <div class="category_item">
+                                <div class=""><img class="category_image" id="category_image1"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal1()">
+                                                <div id="category_meal_name1">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div class=""><img class="category_image" id="category_image2"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal2()">
+                                                <div id="category_meal_name2">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div class=""><img class="category_image" id="category_image3"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal3()">
+                                                <div id="category_meal_name3">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div><img class="category_image" id="category_image4"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal4()">
+                                                <div id="category_meal_name4">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div><img class="category_image" id="category_image5"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal5()">
+                                                <div id="category_meal_name5">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div class=""><img class="category_image" id="category_image6"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal6()">
+                                                <div id="category_meal_name6">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div class=""><img class="category_image" id="category_image7"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal7()">
+                                                <div id="category_meal_name7">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="category_item">
+                                <div class=""><img class="category_image" id="category_image8"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="category_name"><button onclick="directCategoryMainMeal8()">
+                                                <div id="category_meal_name8">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+
+                </div>
+                <div class="area_topic">
+                        <h1 id="area_topic">Area Topic</h1>
+                </div>
+                <div class="area_main_container">
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image1"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal1()">
+                                                <div id="area_meal_name1">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image2"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal2()">
+                                                <div id="area_meal_name2">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image3"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal3()">
+                                                <div id="area_meal_name3">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image4"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal4()">
+                                                <div id="area_meal_name4">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image5"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal5()">
+                                                <div id="area_meal_name5">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image6"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal6()">
+                                                <div id="area_meal_name6">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image7"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal7()">
+                                                <div id="area_meal_name7">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                        <div class="area_item">
+                                <div><img class="area_image" id="area_image8"
+                                                src="https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg"
+                                                alt=""></div>
+                                <div class="area_name"><button onclick="directAreaMainMeal8()">
+                                                <div id="area_meal_name8">Griddled
+                                                        aubergines with sesame dressing</div>
+                                        </button></div>
+                        </div>
+                </div>
+
+
+                <div class="container">
+                        <footer
+                                class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+                                <div class="col-md-4 d-flex align-items-center"> <a href="/"
+                                                class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+                                                aria-label="Bootstrap"> <svg class="bi" width="30" height="24"
+                                                        aria-hidden="true">
+                                                        <use xlink:href="#bootstrap"></use>
+                                                </svg> </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2025
+                                                Company, Inc</span> </div>
+                                <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                                        <li class="ms-3"><a class="text-body-secondary" href="#"
+                                                        aria-label="Instagram"><svg class="bi" width="24" height="24"
+                                                                aria-hidden="true">
+                                                                <use xlink:href="#instagram"></use>
+                                                        </svg></a></li>
+                                        <li class="ms-3"><a class="text-body-secondary" href="#"
+                                                        aria-label="Facebook"><svg class="bi" width="24" height="24">
+                                                                <use xlink:href="#facebook"></use>
+                                                        </svg></a></li>
+                                </ul>
+                        </footer>
+                </div>
+        </main>
+        <script src="js/recipe.js"></script>
+</body>
+
+</html>

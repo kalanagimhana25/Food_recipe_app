@@ -1,0 +1,325 @@
+body{
+    background: rgb(11, 89, 11);
+}
+#home_button{
+    background-color: rgb(11, 89, 11);
+    color: #fbfbfb ;
+}
+ .nav-link{
+   color: #fffffe;
+}
+ .nav-link:hover{
+ color: #a3951b;
+}
+#main_topic{
+    font-size: 30px;
+    margin-right: 50px;
+    color: rgb(59, 234, 234);
+}
+.main_content{
+
+    /* background-image:url(https://img.freepik.com/free-photo/top-view-table-full-food_23-2149209253.jpg?semt=ais_hybrid&w=740&q=80); */
+    height: 200px;
+    width: 70%;
+    /* border-radius: 20px; */
+    display:inline-flexbox;
+    justify-content: center;
+    align-items: center;
+    margin-top:50px;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+.category_list,.area_list{
+    margin-left: 15%;
+    margin-right: 15%;
+    height: 50px;
+    background-color: rgb(11, 89, 11);
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    overflow: auto;
+    border: px solid rgb(250, 252, 250) ;
+}
+.m button{
+  background-color: rgb(11, 89, 11);
+  border: 2px solid rgb(251, 253, 251);
+  border-radius: 13%;
+  color: white;
+  transition: 0.3s;
+}
+.m button:hover{
+color: #E2852E;
+}
+.m{
+    height: 40px;
+    background-color:  rgb(11, 89, 11);
+    flex-basis: 100px;
+    display: flex;
+    justify-content: center;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.search_bar{
+    align-items: center;
+}
+#ingredient_based_search{
+    margin-left: 200px;
+    border-radius: 10px;
+    margin-top: 10px;
+    background-color:#f9f8f8;
+    width: 200px;
+    height: 40px;
+}
+#food_input{
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 30px;
+    margin-top: 10px;
+    background-color:white;
+    width: 50%;
+    height: 50px;
+    border: 3px rgb(11, 89, 11);
+    border-style: solid;
+}
+.wadana{
+    text-align: center;
+    color: #f9faf8;
+    font-family:serif;
+    margin-top: 30px;
+}
+.sub_item{
+    width: 200px;
+    height: 300px;
+    margin-top: 20px;
+    
+}
+.sub_items{
+    background-color: rgb(11, 89, 11);
+    display: flex;
+    gap: 50px;
+    overflow: auto;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 12%;
+    margin-right: 12%;
+    box-shadow:3px 3px 3px 3px  rgb(8, 142, 8);
+}
+/* .sub_items:hover{1
+        box-shadow:3px 3px 3px 3px #237405;
+
+} */
+
+.sub_item button{
+    background: none;
+  border: 2px solid rgb(11, 89, 11);
+  transition: 0.3s;
+}
+.sub_item button:hover{
+     border-color: #109c0e;
+  /* color: rgb(154, 8, 8); */
+  box-shadow:3px 5px 5px 3px rgb(11, 89, 11);
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+
+.sub_discription1{
+    text-align: center;
+    margin: 10% 10%;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif
+}
+.sub_image1{
+    background-position: center;
+    display: flex;
+     width: 200px;
+    height: 200px;
+     
+}
+
+
+/* random recipe */
+
+
+.random_food{
+    display: flex;
+    height: 800px;
+    padding-top: 20px;
+    background-color: rgb(12, 32, 32);
+}
+.random_recipe{
+    flex-direction: column;
+    color: aliceblue;
+    height: 400px;
+    font-size: larger;
+}
+.random_image{
+    background-position: center;
+    display: flex;
+    width: 30%;
+    height: 50%;
+    /* border: 1px solid white; */
+}
+.random_image img{
+    border-radius: 50%;
+}
+.random_button button{
+    width: 50%;
+    background-color: #E2852E;
+}
+#random_recipe_ingredients{
+    color: yellow;
+    margin-left: 10px;
+}
+#random_meal_name{
+margin: 10%;
+text-align: center;
+    color: #f9f8f8;
+}
+#random_recipe_h4{
+    color: #f9f8f8;
+    text-align: center;
+    margin-top: 10%;
+}
+
+#random_recipe_ingredients,#main_recipe_ingredients{
+    text-align: center;
+    margin: 10%;
+}
+
+/* recipe page */
+.recipe_main_container{
+    background-color:rgb(6, 132, 118);
+    display: flex;
+    flex-direction: row;
+    height: 700px;
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 30px;
+     background-color: rgb(7, 106, 7);
+    border: 5px solid  rgb(14, 130, 14);
+      box-shadow:3px 5px 5px 3px rgb(13, 138, 23);
+}
+.recipe_main_left{
+    display: flex;
+    flex-direction: column;
+}
+.recipe_main_right{
+    display: flex;
+    flex-direction: column;
+}
+
+#recipe_main_image{
+    border-radius: 50%;
+    height: 100%;
+    border: 1px solid  rgb(11, 89, 11);
+    margin: 10px;
+}
+.recipe_main_image{
+    height: 75%;
+}
+#main_meal_name{
+    margin-top: 10%;
+    color: #E2852E;
+}
+#main_meal_recipe{
+    color: rgb(196, 208, 196);
+    font-size: 1.3em;
+}
+
+#main_recipe_ingredients{
+    color: #dad4cf;
+}
+.recipe_top{
+    display: flex;
+}
+
+.area_main_container,.category_main_container,.ingredient_main_container{
+   display: flex;
+    gap: 50px;
+    padding-bottom: 40px;
+    justify-content:center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    flex-wrap: wrap;
+    background-color: #168907;
+    border: 5px solid greenyellow;
+      box-shadow:3px 5px 5px 3px rgb(43, 255, 0);
+      border-radius: 10px;
+}
+.area_item,.category_item,.ingredient_item{
+    width: 200px;
+    height: 250px;
+    background-color: rgb(11, 89, 11);
+    margin: 20px 20px;
+    display: flex;
+    flex-direction: column;
+    background: none;
+  border: 2px solid rgb(48, 198, 100);
+  transition: 0.3s;
+    
+}
+.area_item button:hover{
+     border-color: #109c0e;
+  /* color: rgb(154, 8, 8); */
+  box-shadow:3px 5px 5px 3px #07754f;
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+.category_item button:hover{
+     border-color:  rgb(11, 89, 11);
+  /* color: rgb(154, 8, 8); */
+  box-shadow:3px 5px 5px 3px  rgb(11, 89, 11);
+  transform: translateY(-2px);
+  cursor: pointer;
+}.ingredient_item button:hover{
+     border-color: rgb(11, 89, 11);
+  /* color: rgb(154, 8, 8); */
+  box-shadow:3px 5px 5px 3px #07754f;
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+.area_image,.category_image,.ingredient_image{
+    width: 200px;
+    height: 250px;
+    /* margin: 20px; */
+}
+
+#area_topic,#category_topic{
+    color: #f9faf8;
+    text-align: center;
+    margin-top: 30px;
+}
+.category_item button{
+    color: rgb(222, 175, 33);
+    background-color: #168907;
+    border: 1px solid #168907;
+    width: 100%;
+    height: 50px;
+}
+.area_item button{
+    color: rgb(215, 160, 30);
+    background-color: #168907;
+    border: 1px solid #168907;
+    width: 100%;
+    height: 50px;
+}
+.ingredient_item button{
+    color: rgb(222, 161, 50);
+    background-color: #168907;
+    border: 1px solid #168907;
+    width: 100%;
+    height: 50px;
+}
+/* .ingedient_name,.area_name,.category_name{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 10px;
+} */
+
+
+/* .ingredient_page? */
+
+
